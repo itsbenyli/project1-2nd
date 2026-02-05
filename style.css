@@ -1,0 +1,144 @@
+body{
+  margin:0;
+  font-family: Arial;
+}
+
+.big{
+  width:100vw;
+  height:100vh;
+}
+
+.top{
+  height:50vh;
+  background:#e21f2a;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.tt{
+  text-align:center;
+  font-size:100px;
+  font-weight:900;
+  line-height:0.78;
+  letter-spacing:-1.5px;
+  text-transform:uppercase;
+}
+
+
+.tt a{
+  color:#111;
+  text-decoration:none;
+  display:block;
+}
+
+.tt a:hover{
+  text-decoration:underline;
+}
+
+.line{
+  height:18px;
+  background:#111;
+}
+
+.bot{
+  height:50vh;
+  background:#7b5a44;
+  position:relative;
+}
+
+.tip{
+  position:absolute;
+  left:50%;
+  bottom:18px;
+  transform:translateX(-50%);
+  color:#fff;
+  font-family:"Times New Roman";
+  font-size:13px;
+  letter-spacing:1px;
+  text-transform:lowercase;
+}
+
+.rock{
+  position:absolute;
+  width:260px;
+  height:200px;
+  background-size:contain;
+  background-repeat:no-repeat;
+  background-position:center;
+  border:none;
+  box-shadow:none;
+  text-decoration:none;
+}
+
+.rock:hover{
+  transform:scale(1.06);
+}
+
+.r1{ left:6%; top:10%;  transform:rotate(-7deg); background-image:url("./images/stone1.png"); }
+.r2{ left:30%; top:2%;  transform:rotate(9deg);  background-image:url("./images/stone2.png"); }
+.r3{ left:60%; top:12%; transform:rotate(-12deg); background-image:url("./images/stone3.png"); }
+.r4{ left:16%; top:52%; transform:rotate(6deg);  background-image:url("./images/stone4.png"); }
+.r5{ left:56%; top:54%; transform:rotate(-9deg); background-image:url("./images/stone5.png"); }
+
+.redpage{
+  width:100vw;
+  height:100vh;
+  background:#e21f2a;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.onlyrock{
+  width:560px;
+  height:440px;
+  background-size:contain;
+  background-repeat:no-repeat;
+  background-position:center;
+}
+
+.back{
+  position:absolute;
+  left:50%;
+  bottom:22px;
+  transform:translateX(-50%);
+  color:#fff;
+  text-decoration:none;
+  border:1px solid rgba(255,255,255,0.7);
+  padding:10px 14px;
+  border-radius:999px;
+  font-size:14px;
+}
+
+.textpage{
+  width:100vw;
+  height:100vh;
+  background:#7b5a44;
+  color:#fff;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+}
+
+.txt{
+  width:900px;
+  text-align:center;
+  padding:40px;
+}
+
+.h1{
+  font-family:"Times New Roman";
+  font-size:56px;
+  margin:0 0 16px 0;
+  text-transform:uppercase;
+}
+
+.p{
+  font-size:24px;
+  line-height:1.35;
+  margin:0;
+  opacity:0.95;
+}
